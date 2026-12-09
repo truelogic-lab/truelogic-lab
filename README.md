@@ -12,3 +12,32 @@
     Open Source & Building in Public
   </a>
 </p>
+
+
+---
+
+<h2 align="center">🛠️ Tech Stack</h2>
+
+<h3 align="center">Languages</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,js,ts,html,css" />
+</p>
+
+<h3 align="center">Frontend Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vue,react,bootstrap,vite" />
+</p>
+
+<h3 align="center">Backend Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,laravel" />
+</p>
+
+<h3 align="center">Database & Tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,vscode,linux" />
+</p>
