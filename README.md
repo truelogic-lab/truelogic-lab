@@ -62,4 +62,29 @@
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=truelogic-lab&theme=tokyo-night&hide_border=true" />
 </p>
+---
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<p align="center">
+  <a href="https://github.com/truelogic-lab/Webtic-pos">
+    <b>Webtic POS</b>
+  </a>
+  <br />
+  Point of Sale management system.
+</p>
+
+<p align="center">
+  <a href="https://github.com/truelogic-lab/warren-xmd">
+    <b>Warren XMD</b>
+  </a>
+  <br />
+  WhatsApp automation and bot project.
+</p>
+
+<p align="center">
+  <a href="https://github.com/truelogic-lab">
+    <b>Explore More Projects</b>
+  </a>
+</p>
 
