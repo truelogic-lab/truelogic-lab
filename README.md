@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./file_00000000a72081fabfed3f312d3042ed.png" width="100%" alt="Warren Musungu - Developer Banner" />
+  <img src="./fc60cd75fea8cd2d032515bbf63daab2.jpg" width="100%" alt="Warren Musungu - Developer Banner" />
 </p>
 
 <h1 align="center">Hi, I'm Warren Musungu</h1>
