@@ -1,6 +1,8 @@
+
 <p align="center">
   <img src="./file_00000000a72081fabfed3f312d3042ed.png" width="100%" alt="Warren Musungu - Developer Banner" />
 </p>
+
 <h1 align="center">Hi 👋, I'm Warren Musungu</h1>
 
 <h3 align="center">Web Developer • Frontend & API Developer</h3>
@@ -9,37 +11,26 @@
   Building practical digital products, web applications, and developer tools.
 </p>
 
-<p align="center">
-  <a href="https://github.com/truelogic-lab">
-    
-  </a>
-</p>
-
-
 ---
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
 <h3 align="center">Languages</h3>
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php,js,ts,html,css" />
 </p>
 
 <h3 align="center">Frontend Development</h3>
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=vue,react,bootstrap,vite" />
 </p>
 
 <h3 align="center">Backend Development</h3>
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express,laravel" />
 </p>
 
 <h3 align="center">Database & Tools</h3>
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,vscode,linux" />
 </p>
@@ -49,22 +40,21 @@
 <h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=truelogic-lab&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=truelogic-lab&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=truelogic-lab&theme=tokyonight" alt="GitHub Statistics" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=truelogic-lab&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
 <h3 align="center">Most Used Languages</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=truelogic-lab&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=truelogic-lab&theme=tokyonight" alt="Most Used Languages" />
 </p>
 
 <h3 align="center">Contribution Activity</h3>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=truelogic-lab&theme=tokyo-night&hide_border=true" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=truelogic-lab&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Activity" />
 </p>
----
 
 ---
 
@@ -162,6 +152,7 @@
   <i>Web Developer • Frontend & API Developer</i>
 </p>
 
+---
 
 <h2 align="center">🤝 Let's Connect</h2>
 
@@ -171,16 +162,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/truelogic-lab">
-    GitHub
-  </a>
+  <a href="https://github.com/truelogic-lab">GitHub</a>
   &nbsp; • &nbsp;
-  <a href="mailto:warrenmusungu3@gmail.com">
-    Email
-  </a>
+  <a href="mailto:warrenmusungu3@gmail.com">Email</a>
 </p>
 
 <p align="center">
   <b>Building. Learning. Shipping.</b>
 </p>
-
