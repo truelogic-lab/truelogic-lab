@@ -180,6 +180,7 @@
 
 ---
 
+
 <h2 align="center">
   <img src="https://api.iconify.design/lucide/handshake.svg?color=%2300D9FF" width="25" height="25" />
   LET'S CONNECT
@@ -192,10 +193,25 @@
 
 <p align="center">
   <a href="https://github.com/truelogic-lab">
-    <img src="https://img.shields.io/badge/GitHub-0284C7?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-@truelogic--lab-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.facebook.com/profile.php?id=61593375011023">
+    <img src="https://img.shields.io/badge/Facebook-Warren%20Musungu-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+  </a>
+  <a href="https://www.tiktok.com/@warrenmusungu">
+    <img src="https://img.shields.io/badge/TikTok-@warrenmusungu-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://wa.me/254136726609">
+    <img src="https://img.shields.io/badge/WhatsApp-Chat%20with%20me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
+  <a href="https://www.musungu.co.ke">
+    <img src="https://img.shields.io/badge/Website-musungu.co.ke-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="mailto:warrenmusungu3@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0369A1?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
