@@ -87,4 +87,26 @@
     <b>Explore More Projects</b>
   </a>
 </p>
+---
+
+<h2 align="center">🤝 Let's Connect</h2>
+
+<p align="center">
+  I'm open to web development projects, collaborations,
+  and opportunities to build useful digital products.
+</p>
+
+<p align="center">
+  <a href="https://github.com/truelogic-lab">
+    GitHub
+  </a>
+  &nbsp; • &nbsp;
+  <a href="mailto: warrenmusungu3@gmail.com">
+    Email
+  </a>
+</p>
+
+<p align="center">
+  <b>Building. Learning. Shipping.</b>
+</p>
 
