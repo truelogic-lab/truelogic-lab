@@ -3,7 +3,7 @@
   <img src="./file_00000000a72081fabfed3f312d3042ed.png" width="100%" alt="Warren Musungu - Developer Banner" />
 </p>
 
-<h1 align="center">Hi 👋, I'm Warren Musungu</h1>
+<h1 align="center">Hi, I'm Warren Musungu</h1>
 
 <h3 align="center">Web Developer • Frontend & API Developer</h3>
 
@@ -11,33 +11,50 @@
   Building practical digital products, web applications, and developer tools.
 </p>
 
+<p align="center">
+  <a href="https://github.com/truelogic-lab">
+    <img src="https://img.shields.io/badge/GitHub-Profile-0284C7?style=flat-square&logo=github&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Web%20%26%20API%20Development-0EA5E9?style=flat-square" />
+</p>
+
 ---
 
-<h2 align="center">🛠️ Tech Stack</h2>
+<h2 align="center">
+  <img src="https://api.iconify.design/lucide/wrench.svg?color=%2300D9FF" width="25" height="25" /> 
+  TECH STACK
+</h2>
 
 <h3 align="center">Languages</h3>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php,js,ts,html,css" />
 </p>
 
 <h3 align="center">Frontend Development</h3>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=vue,react,bootstrap,vite" />
 </p>
 
 <h3 align="center">Backend Development</h3>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express,laravel" />
 </p>
 
 <h3 align="center">Database & Tools</h3>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,vscode,linux" />
 </p>
 
 ---
 
-<h2 align="center">📊 GitHub Analytics</h2>
+<h2 align="center">
+  <img src="https://api.iconify.design/lucide/chart-no-axes-combined.svg?color=%2300D9FF" width="25" height="25" />
+  GITHUB ANALYTICS
+</h2>
 
 <p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=truelogic-lab&theme=tokyonight" alt="GitHub Statistics" />
@@ -62,7 +79,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Things+I'm+Building;Projects+Built+With+Purpose;Turning+Ideas+Into+Software" />
 </p>
 
-<h2 align="center">🚀 FEATURED PROJECTS</h2>
+<h2 align="center">
+  <img src="https://api.iconify.design/lucide/rocket.svg?color=%2300D9FF" width="27" height="27" />
+  FEATURED PROJECTS
+</h2>
 
 <p align="center">
   <b>A collection of ideas turned into real software through creativity, consistency, and code.</b>
@@ -72,7 +92,10 @@
 
 ---
 
-<h3>🛒 01. WEBTIC POS — POINT OF SALE MANAGEMENT SYSTEM</h3>
+<h3>
+  <img src="https://api.iconify.design/lucide/shopping-cart.svg?color=%2300D9FF" width="22" height="22" />
+  01. WEBTIC POS — POINT OF SALE MANAGEMENT SYSTEM
+</h3>
 
 <p>
   <a href="https://github.com/truelogic-lab/Webtic-pos">
@@ -105,7 +128,10 @@
 
 ---
 
-<h3>🤖 02. WARREN XMD — WHATSAPP AUTOMATION BOT</h3>
+<h3>
+  <img src="https://api.iconify.design/lucide/bot.svg?color=%2300D9FF" width="22" height="22" />
+  02. WARREN XMD — WHATSAPP AUTOMATION BOT
+</h3>
 
 <p>
   <a href="https://github.com/truelogic-lab/warren-xmd">
@@ -154,7 +180,10 @@
 
 ---
 
-<h2 align="center">🤝 Let's Connect</h2>
+<h2 align="center">
+  <img src="https://api.iconify.design/lucide/handshake.svg?color=%2300D9FF" width="25" height="25" />
+  LET'S CONNECT
+</h2>
 
 <p align="center">
   I'm open to web development projects, collaborations,
@@ -162,9 +191,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/truelogic-lab">GitHub</a>
-  &nbsp; • &nbsp;
-  <a href="mailto:warrenmusungu3@gmail.com">Email</a>
+  <a href="https://github.com/truelogic-lab">
+    <img src="https://img.shields.io/badge/GitHub-0284C7?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="mailto:warrenmusungu3@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0369A1?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
 <p align="center">
