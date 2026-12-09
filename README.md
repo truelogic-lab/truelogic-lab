@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/truelogic-lab">
-    Open Source & Building in Public
+    
   </a>
 </p>
 
