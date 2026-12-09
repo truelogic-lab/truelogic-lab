@@ -5,7 +5,7 @@
 
 <h1 align="center">Hi, I'm Warren Musungu 👋</h1>
 
-<h3 align="center">Web Developer • Full stuck & API Developer</h3>
+<h3 align="center">Web Developer • Full stack & API Developer</h3>
 
 <p align="center">
   Building practical digital products, web applications, and developer tools.
