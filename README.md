@@ -66,30 +66,102 @@
 </p>
 ---
 
-<h2 align="center">🚀 Featured Projects</h2>
-
-<p align="center">
-  <a href="https://github.com/truelogic-lab/Webtic-pos">
-    <b>Webtic POS</b>
-  </a>
-  <br />
-  Point of Sale management system.
-</p>
-
-<p align="center">
-  <a href="https://github.com/truelogic-lab/warren-xmd">
-    <b>Warren XMD</b>
-  </a>
-  <br />
-  WhatsApp automation and bot project.
-</p>
-
-<p align="center">
-  <a href="https://github.com/truelogic-lab">
-    <b>Explore More Projects</b>
-  </a>
-</p>
 ---
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Things+I'm+Building;Projects+Built+With+Purpose;Turning+Ideas+Into+Software" />
+</p>
+
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
+
+<p align="center">
+  <b>A collection of ideas turned into real software through creativity, consistency, and code.</b>
+  <br />
+  <i>Building useful technology. Solving practical problems. Improving every day.</i>
+</p>
+
+---
+
+<h3>🛒 01. WEBTIC POS — POINT OF SALE MANAGEMENT SYSTEM</h3>
+
+<p>
+  <a href="https://github.com/truelogic-lab/Webtic-pos">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p>
+  <b>Webtic POS</b> is a modern point-of-sale software project designed around the everyday needs of businesses. The goal is to bring business operations into one organized digital experience, with a clean interface and a structured backend.
+</p>
+
+<p>
+  I'm developing this application using <b>Laravel and PHP</b> on the backend, alongside <b>Vue 3, TypeScript, and Vite</b> on the frontend. The project brings together API development, frontend engineering, and application architecture.
+</p>
+
+<p>
+  What makes this project meaningful to me is the opportunity to build practical business software, pay attention to security and maintainability, and continuously improve the experience as the application grows.
+</p>
+
+<p>
+  <b>TECHNOLOGIES USED</b><br />
+  <img src="https://skillicons.dev/icons?i=laravel,php,vue,ts,vite,bootstrap" />
+</p>
+
+<p>
+  <a href="https://github.com/truelogic-lab/Webtic-pos">
+    <b>EXPLORE WEBTIC POS →</b>
+  </a>
+</p>
+
+---
+
+<h3>🤖 02. WARREN XMD — WHATSAPP AUTOMATION BOT</h3>
+
+<p>
+  <a href="https://github.com/truelogic-lab/warren-xmd">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://warren-xmd.vercel.app">
+    <img src="https://img.shields.io/badge/LIVE_WEBSITE-0369A1?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
+
+<p>
+  <b>Warren XMD</b> is a multi-session WhatsApp automation project built with <b>Node.js and JavaScript</b>. It uses the <b>Baileys</b> library to connect with WhatsApp and provides a foundation for automated messaging and bot-powered workflows.
+</p>
+
+<p>
+  This project represents my interest in backend engineering, automation, and creating developer tools that make digital tasks easier. I work on improving its structure, functionality, and deployment while exploring practical ways to build reliable automation systems.
+</p>
+
+<p>
+  <b>TECHNOLOGIES USED</b><br />
+  <img src="https://skillicons.dev/icons?i=nodejs,js,express,postgres" />
+</p>
+
+<p>
+  <a href="https://github.com/truelogic-lab/warren-xmd">
+    <b>EXPLORE WARREN XMD →</b>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Always+Building.;Always+Learning.;Always+Moving+Forward." />
+</p>
+
+<p align="center">
+  <a href="https://github.com/truelogic-lab?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE_ALL_MY_PROJECTS-0284C7?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <b>Warren Musungu</b><br />
+  <i>Web Developer • Frontend & API Developer</i>
+</p>
+
 
 <h2 align="center">🤝 Let's Connect</h2>
 
