@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="./file_00000000a72081fabfed3f312d3042ed.png" width="100%" alt="Warren Musungu - Developer Banner" />
+</p>
 <h1 align="center">Hi 👋, I'm Warren Musungu</h1>
 
 <h3 align="center">Web Developer • Frontend & API Developer</h3>
