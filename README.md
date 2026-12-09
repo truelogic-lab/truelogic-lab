@@ -101,7 +101,7 @@
     GitHub
   </a>
   &nbsp; • &nbsp;
-  <a href="mailto: warrenmusungu3@gmail.com">
+  <a href="mailto:warrenmusungu3@gmail.com">
     Email
   </a>
 </p>
